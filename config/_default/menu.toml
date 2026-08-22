@@ -8,17 +8,17 @@
 #newtab = true
 
 [[social]]
-    identifier = "instagram"
-    name       = "Instagram"
-    url        = "https://instagram.com/binodhex"
+    identifier = "github"
+    name       = "GitHub"
+    url        = "https://github.com/CaiJimmy/hugo-theme-stack"
 
     [social.params]
-        icon = "brand-instagram"
+        icon = "brand-github"
 
-#[[social]]
-#    identifier = "twitter"
-#    name       = "Twitter"
-#    url        = "https://twitter.com"
+[[social]]
+    identifier = "twitter"
+    name       = "Twitter"
+    url        = "https://twitter.com"
 
-#    [social.params]
-#        icon = "brand-twitter"
+    [social.params]
+        icon = "brand-twitter"
